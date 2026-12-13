@@ -45,7 +45,7 @@ RUN xx-cargo build --release --locked -p server \
  && xx-verify --static /auction-adda \
  && mkdir /data
 
-FROM alpine:3.24
+FROM alpine:3.25
 WORKDIR /app
 ENV PORT=8787 DATA_DIR=/data STATIC_DIR=/app/dist
 COPY LICENSE ./
