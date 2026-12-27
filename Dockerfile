@@ -19,7 +19,7 @@ RUN npm run build
 
 FROM --platform=$BUILDPLATFORM tonistiigi/xx:1.10.0 AS xx
 
-FROM --platform=$BUILDPLATFORM lukemathwalker/cargo-chef:0.1.78-rust-alpine AS chef
+FROM --platform=$BUILDPLATFORM lukemathwalker/cargo-chef:0.1.79-rust-alpine AS chef
 COPY --from=xx / /
 RUN apk add --no-cache clang lld
 WORKDIR /app
